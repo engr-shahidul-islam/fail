@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>লগইন ব্যর্থ - গ্রিন সিটি নেট</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+      @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700&family=Hind+Siliguri:wght@400;700&display=swap');
+      body { font-family: 'Hind Siliguri', sans-serif; background-color: #f8fafc; }
+      .figma-card { width: 100%; max-width: 420px; background: #fff; border-radius: 32px; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05); }
+      .btn-retry { background: #ef4444; transition: all 0.3s ease; }
+      .btn-retry:hover { background: #dc2626; transform: translateY(-1px); }
+  </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+  <div class="figma-card p-10 text-center mx-4 border-t-4 border-red-500">
+      <div class="w-20 h-20 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-6">
+          <i class="fas fa-exclamation-triangle text-red-500 text-3xl"></i>
+      </div>
+      <h1 class="text-2xl font-bold text-slate-800">লগইন ব্যর্থ হয়েছে</h1>
+      <p class="text-slate-500 mt-4 text-sm leading-relaxed">দুঃখিত! ইউজারনেম অথবা পাসওয়ার্ড ভুল। অনুগ্রহ করে সঠিক তথ্য দিয়ে আবার চেষ্টা করুন অথবা প্যাকেজ কিনুন।</p>
+      <button onclick="window.history.back()" class="w-full btn-retry text-white font-bold py-4 rounded-2xl shadow-lg mt-8 mb-4">আবার চেষ্টা করুন</button>
+      <div class="pt-6 border-t border-dashed border-slate-200">
+          <p class="text-[10px] text-slate-400 uppercase">পেমেন্ট বা সাহায্যের জন্য</p>
+          <a href="tel:01864899822" class="text-xl font-extrabold text-red-500">০১৮৬৪৮৯৯৮২২</a>
+      </div>
+  </div>
+</body>
+</html>
